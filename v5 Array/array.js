@@ -116,3 +116,66 @@ for (let i = 0; i <= arr1.length; i++) {
   }
 }
 process.stdout.write(arr1 + "\n");
+
+process.stdout.write(
+  "**********************************************************************************************\n"
+);
+
+console.log("WAP left rotation by 1 array");
+const x = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+let tempX = x[0];
+for (let i = 0; i <= x.length - 1; i++) {
+  x[i] = x[i + 1];
+}
+console.log(tempX);
+x[x.length - 1] = tempX;
+process.stdout.write(x + "\n");
+
+process.stdout.write(
+  "**********************************************************************************************\n"
+);
+
+console.log("WAP right  rotation by 1 array");
+
+const y = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+let tempY = y[y.length - 1];
+for (let i = y.length - 1; i >= 0; i--) {
+  y[i] = y[i - 1]; //x[0]=1,x[1]=x[2],
+  console.log(y[i]);
+}
+y[0] = tempY;
+process.stdout.write(y + "\n");
+
+process.stdout.write(
+  "**********************************************************************************************\n"
+);
+
+console.log("WAP right and left rotaion by n element   rotation by 1 array");
+console.log("left rotate");
+const d = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const n = 2;
+let tempD;
+for (let i = 0; i <= n - 1; i++) {
+  tempD = d[0];
+  console.log(tempD);
+  for (let j = 0; j < d.length; j++) {
+    d[j] = d[j + 1];
+  }
+  // console.log(i, d.length);
+  d[d.length - 1] = tempD;
+}
+process.stdout.write(d + "\n");
+
+console.log("right rotate");
+
+const e = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const o = 3;
+let tempE = 0;
+for (let i = 1; i <= o; i++) {
+  tempE = e[e.length - 1];
+  for (let j = e.length - 1; j >= 0; j--) {
+    e[j] = e[j - 1];
+  }
+  e[0] = tempE;
+}
+process.stdout.write(e + "\n");
